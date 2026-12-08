@@ -254,7 +254,7 @@ const CLOUDINARY_COMPROBANTES = Object.freeze({
 
 function esURLImagenCloudinaryValida(valor) {
   return typeof valor === "string" && valor.length <= 1500
-    && /^https:\/\/res\.cloudinary\.com\/mpoyykfh\/image\/upload\/v[0-9]+\/[A-Za-z0-9_/-]+\.(jpg|jpeg|png)$/.test(valor);
+    && /^https:\/\/res\.cloudinary\.com\/pqgvzuia\/image\/upload\/v[0-9]+\/[A-Za-z0-9_/-]+\.(jpg|jpeg|png)$/.test(valor);
 }
 
 // Alias conservado para los comprobantes y páginas de pedidos existentes.
@@ -266,7 +266,7 @@ function validarImagenCloudinary(imagen) {
     throw new Error("La imagen de Cloudinary no es válida.");
   }
   const identificador = new URL(imagen.url).pathname
-    .replace(/^\/mpoyykfh\/image\/upload\/v[0-9]+\//, "").replace(/\.(jpg|jpeg|png)$/, "");
+    .replace(/^\/pqgvzuia\/image\/upload\/v[0-9]+\//, "").replace(/\.(jpg|jpeg|png)$/, "");
   if (identificador !== imagen.publicId) throw new Error("El identificador de la imagen no coincide.");
   return { url: imagen.url, publicId: imagen.publicId };
 }
