@@ -6,12 +6,13 @@
 
 // Configuración de la aplicación web en Firebase.
 const firebaseConfig = {
-  apiKey: "AIzaSyB6AciCXvdtqChPamGnOUenU060NLbjUEY",
-  authDomain: "agromarket-uleam-ad3a4.firebaseapp.com",
-  projectId: "agromarket-uleam-ad3a4",
-  storageBucket: "agromarket-uleam-ad3a4.firebasestorage.app",
-  messagingSenderId: "360128437070",
-  appId: "1:360128437070:web:38c0c13afc722625935c1f"
+  apiKey: "AIzaSyDi0kEdXoL6t4Mxz-kqr_zxOoyryJI79cU",
+  authDomain: "agromarket-uleam-d4390.firebaseapp.com",
+  projectId: "agromarket-uleam-d4390",
+  storageBucket: "agromarket-uleam-d4390.firebasestorage.app",
+  messagingSenderId: "236069931604",
+  appId: "1:236069931604:web:102cc55acb2878cd26fbc1",
+  measurementId: "G-GEQ2FVZG9N"
 };
 
 // Usar emuladores únicamente en el servidor local de pruebas.

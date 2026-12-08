@@ -248,7 +248,7 @@ class PagoEfectivoRetiro extends PagoEfectivo {}
 
 // Configuración pública de subida. Nunca se incluye API Secret en el navegador.
 const CLOUDINARY_COMPROBANTES = Object.freeze({
-  cloudName: "mpoyykfh",
+  cloudName: "pqgvzuia",
   uploadPreset: "agromarket_comprobantes"
 });
 

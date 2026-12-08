@@ -111,7 +111,7 @@ service cloud.firestore {
         ) || (
           pedido.forma_pago == "transferencia"
           && pedido.comprobante_url is string && pedido.comprobante_url.size() <= 1500
-          && pedido.comprobante_url.matches("^https://res[.]cloudinary[.]com/mpoyykfh/image/upload/v[0-9]+/[A-Za-z0-9_/-]+[.](jpg|jpeg|png)$")
+          && pedido.comprobante_url.matches("^https://res[.]cloudinary[.]com/pqgvzuia/image/upload/v[0-9]+/[A-Za-z0-9_/-]+[.](jpg|jpeg|png)$")
           && pedido.comprobante_public_id is string
           && pedido.comprobante_public_id.size() > 0 && pedido.comprobante_public_id.size() <= 500
           && pedido.comprobante_public_id.matches("^[A-Za-z0-9_/-]+$")
